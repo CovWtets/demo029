@@ -1,0 +1,20 @@
+FOTOS: alle von Unsplash (https://unsplash.com/license), Version 2 vom 14.12.2026. Gefunden über die Unsplash-Suche mit Filter „Free“.
+Lizenz je Foto nicht automatisch geprüft: vor einer Veröffentlichung jede Fotoseite öffnen und „Free to use under the Unsplash License“ prüfen (kein Unsplash+).
+Quelle jeweils https://images.unsplash.com/photo-<ID>
+
+hero.jpg / hero-m.jpg 1779636489740-6077a4198be6  Kenny Perez       (zwei Männer mähen/trimmen; auch in premium-landscapes als lawn.jpg)
+s-landscape.jpg   1719567928185-f8af6022b23b  Anees Ur Rehman      (Schaufel in Sand/Kies)
+s-cleanup.jpg     1779636489748-c66b48a94c39  Kenny Perez          (Mann trimmt Unkraut am Gehweg)
+s-moving.jpg      1769972557854-7eae6f95585b  Rosa Jakobi          (Mann trägt Matratze)
+s-labor.jpg       1734079692160-fcbe4be6ab96  FRAEM GmbH           (Arbeiter mit Schubkarre)
+estimate.jpg      1634081727680-fa43e3237d5a  Wendell Shinn        (roter Rechen auf Laub)
+band.jpg          1773597920189-760c83b90181  Dennis Lamberth      (Saguaro, blauer Himmel)
+w1.jpg            1780419748459-075ce111534a  Kenny Perez          (Mann mäht neben Haus)
+w2.jpg            1734303023491-db8037a21f09  Michael Smith        (Rasenmähen)
+w3.jpg            1517478615425-ea923377dac7  Théo Dorp            (Transporter wird beladen)
+w4.jpg            1647978403048-2e5099133ea3  Emilie               (Schaufel in roter Erde)
+
+Personen sind Stockfotos, nicht als eigenes Team ausgeben. Für die echte Seite durch deren Instagram-Fotos ersetzen (mit Zustimmung).
+TEXTE: Grundlage nur die Instagram-Bio (Family-Owned, Tucson AZ, Landscaping & Yard Cleanups, Moving Help, General Labor, DM photos for Free Estimates).
+Leistungs-Einzelheiten von mir formuliert, vom Kunden bestätigen lassen. Kein Telefon bekannt. „Company“, @company, info@company.com = Platzhalter.
+SCHRIFT: Inter + Barlow Condensed (SIL OFL), lokal in fonts/.
